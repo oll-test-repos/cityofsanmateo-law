@@ -1,24 +1,24 @@
 {
  "signatures": [
   {
-   "keyid": "ba65808977548012b65ab8229f7b939e2339703cec3686ef816f2480274e7f9b",
-   "sig": "37ca608879f13d7e817fcda20fba83dc69738f50258766e4eb9fe6394d81f410e792bb81cd63a9b3fb031edda2bc2521775c00682258850d3ce9566472e30e9fdd5038f8af16ac83fb57ad946f58d8f107116fd4bd14ecb0056bc8511dc9fbc7ec990fe56076c1f079e834acb2387114bae5cae996b141142a42b3a1a385dc570b07b40934d8426e98b45ae195cfd0eef262f1452d2d1bc2873899f33b594c19139684b3dcb0e76efe656c37c9b57ff9871ef8a3b3b268f7cd6a9745a92515a824ac42f3fbf32c5c6d7705621114717639e19a3367132053920cfbec8750aab3efc53b2602fb43448dc96e8c73dd0b52e13ab59d8b2450289d5f9b0d166e968f"
+   "keyid": "49de60a1e83d06928a0ede28cfb46315d1379ba043d6eae101493dbe9fde8b3b",
+   "sig": "306402304665a2c83e4fc8cfa8526daa449f08bb2c87a0a5227232e35b7f0e0ced68012ed0cb6aabaaf19b3a232daddfc668347602304b51feefe9c58b24254b516d0e9d86df1e0c47e99eebd855c983ad04b6ee3172e35478559ce72c0b529eb42bd0f8bdbb"
   }
  ],
  "signed": {
   "_type": "targets",
   "delegations": {
    "keys": {
-    "ba65808977548012b65ab8229f7b939e2339703cec3686ef816f2480274e7f9b": {
+    "49de60a1e83d06928a0ede28cfb46315d1379ba043d6eae101493dbe9fde8b3b": {
      "keyid_hash_algorithms": [
       "sha256",
       "sha512"
      ],
-     "keytype": "rsa",
+     "keytype": "ecdsa",
      "keyval": {
-      "public": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtdvJF1Q7fRNTQfgGMH/W\n2Sb4O/PemLHKcBj6Q1Nadvii+lF+lfsD/VqzEuNaM2fpJpostWzJR1jdeyjRZS9G\ndToEA9iSD0MczHRLWa9a1NMcPBC/Edts1oXogk23+NSL/Ugc5H+WikDuwMMYhA3o\nNgVgAtfDfJQJFkbI033DwcYjbBmlt/gnTVNUSHuoG8M2EurchMnZZIqSawEaL82Q\nIFUhEuGSljcb/WRj6XHY7upCvjJOMN2kH/zz4kGR8j5t61TKiLiepjunuQMGg+fl\njEm4v0fandpwWLdx7kYSbftmbQjnuPhBd3g3BQ721O4dYkLA/ncca9XryLqN8Cac\ngQIDAQAB\n-----END PUBLIC KEY-----\n"
+      "public": "-----BEGIN PUBLIC KEY-----\nMHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEH/tZzwaj+D5wpGnKQgjjj4Iq++aoAcLO\nYk5lQk2c8MTdlLirW5039cSwmdOeqTQ36IuYFtkjg1S9RJhajUUcZAaSXHhgWgW3\nvtTNmgT+wYbI9C5loUeJjbgqG5EsQ00z\n-----END PUBLIC KEY-----\n"
      },
-     "scheme": "rsa-pkcs1v15-sha256"
+     "scheme": "ecdsa-sha2-nistp384"
     },
     "d4d3bb6342cec2874975654b613474482c8a181d021eb79ed7aecbbb6f6fe542": {
      "keyid_hash_algorithms": [
@@ -35,7 +35,7 @@
    "roles": [
     {
      "keyids": [
-      "ba65808977548012b65ab8229f7b939e2339703cec3686ef816f2480274e7f9b"
+      "49de60a1e83d06928a0ede28cfb46315d1379ba043d6eae101493dbe9fde8b3b"
      ],
      "name": "law",
      "paths": [
@@ -52,7 +52,7 @@
     },
     {
      "keyids": [
-      "ba65808977548012b65ab8229f7b939e2339703cec3686ef816f2480274e7f9b"
+      "49de60a1e83d06928a0ede28cfb46315d1379ba043d6eae101493dbe9fde8b3b"
      ],
      "name": "rdf",
      "paths": [
@@ -65,7 +65,7 @@
     },
     {
      "keyids": [
-      "ba65808977548012b65ab8229f7b939e2339703cec3686ef816f2480274e7f9b"
+      "49de60a1e83d06928a0ede28cfb46315d1379ba043d6eae101493dbe9fde8b3b"
      ],
      "name": "docs",
      "paths": [
@@ -76,7 +76,7 @@
     },
     {
      "keyids": [
-      "ba65808977548012b65ab8229f7b939e2339703cec3686ef816f2480274e7f9b",
+      "49de60a1e83d06928a0ede28cfb46315d1379ba043d6eae101493dbe9fde8b3b",
       "d4d3bb6342cec2874975654b613474482c8a181d021eb79ed7aecbbb6f6fe542"
      ],
      "name": "assets",
@@ -88,7 +88,7 @@
     }
    ]
   },
-  "expires": "2026-08-25T19:58:54Z",
+  "expires": "2027-03-25T16:26:26Z",
   "spec_version": "1.0.31",
   "targets": {
    "last_copied_commits.json": {
@@ -134,6 +134,6 @@
     "length": 0
    }
   },
-  "version": 22
+  "version": 23
  }
 }
